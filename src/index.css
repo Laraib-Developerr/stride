@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Inter font, self-hosted through npm (works offline, no Google Fonts request) */
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+/* ------------------------------------------------------------------
+   STRIDE design tokens  (taken from the "Style guide" screen)
+   Using them in JSX:  bg-primary  bg-navy  bg-page  rounded-field  rounded-card
+   Everything else uses Tailwind's default slate / blue / green / red palette,
+   which matches the style-guide hex values exactly.
+------------------------------------------------------------------- */
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-primary: #1d4ed8;   /* Primary buttons, links, active menu item */
+  --color-navy: #0b1e4a;      /* Sidebar and login left panel */
+  --color-navy-edge: #475d8f; /* Logout button border on navy */
+  --color-navy-line: #2c437a; /* Divider on navy */
+  --color-page: #f5f7fb;      /* Page background */
+
+  --radius-field: 10px;       /* inputs and buttons */
+  --radius-card: 14px;        /* white cards */
+
+  /* The design uses the browser's default line-height ("normal"), not Tailwind's 1.5 */
+  --text-xs--line-height: normal;
+  --text-sm--line-height: normal;
+  --text-base--line-height: normal;
+  --text-lg--line-height: normal;
+  --text-xl--line-height: normal;
+  --text-2xl--line-height: normal;
+}
+
+body {
+  background-color: var(--color-page);
+  color: #0f172a;
+  font-family: var(--font-sans);
+}
+
+html {
+  line-height: normal;
+}
